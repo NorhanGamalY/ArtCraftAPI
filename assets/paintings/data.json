@@ -1,0 +1,163 @@
+[
+    {
+        "file": "whiteBlossom.jpeg",
+        "title": "Whispering White Blossoms",
+        "material": "Acrylic on canvas",
+        "dimensions": "20 x 30 cm",
+        "price": 200,
+        "description": "Soft white blossoms gently spread across dark branches, expressing calmness, purity, and quiet natural beauty.",
+        "date": "2024-09-24",
+        "status": "available"
+    },
+    {
+        "file": "SilentPetals1.jpeg",
+        "title": "Silent Petals",
+        "material": "Acrylic on canvas",
+        "dimensions": "40 x 50 cm",
+        "price": 450,
+        "description": "A delicate composition of white flowers floating in a misty atmosphere, reflecting silence, softness, and inner peace.",
+        "date": "2024-8-22",
+        "status": "available",
+        "collection": {
+            "name": "shadows"
+        }
+    },
+    {
+        "file": "SilentPetals2.jpeg",
+        "title": "Silent Petals",
+        "material": "Acrylic on canvas",
+        "dimensions": "40 x 50 cm",
+        "price": 450,
+        "description": "A delicate composition of white flowers floating in a misty atmosphere, reflecting silence, softness, and inner peace.",
+        "date": "2024-8-22",
+        "status": "available",
+        "collection": {
+            "name": "shadows"
+        }
+    },
+    {
+        "file": "goldentree.jpeg",
+        "title": "Golden Tree Under Moonlight",
+        "material": "Acrylic on canvas",
+        "dimensions": "20 x 30 cm",
+        "price": 200,
+        "description": "A glowing golden tree beneath a pale moon, capturing the warmth of nature against a peaceful night sky.",
+        "date": "2024-02-01",
+        "status": "sold_out"
+    },
+    {
+        "file": "SunflowersinLight.jpeg",
+        "title": "Sunflowers in Light",
+        "material": "Acrylic on canvas",
+        "dimensions": "25 x 35 cm",
+        "price": 300,
+        "description": "Bright sunflowers standing in soft light, symbolizing hope, growth, and quiet happiness.",
+        "date": "2025-5-2",
+        "status": "available"
+    },
+    {
+        "file": "BetweenLightandLines.jpeg",
+        "title": "Between Light and Lines",
+        "material": "Acrylic on canvas",
+        "dimensions": "25 x 35 cm",
+        "price": 300,
+        "description": "Minimal floral line art blending warm yellow tones with soft gray shades, representing balance between simplicity and emotion.",
+        "date": "2025-5-2",
+        "status": "available"
+    },
+    {
+        "file": "AutumnHome.jpeg",
+        "title": "Autumn Home",
+        "material": "Acrylic on canvas",
+        "dimensions": "20 x 30 cm",
+        "price": 350,
+        "description": "A cozy house surrounded by warm autumn trees, reflecting comfort, nostalgia, and the beauty of quiet moments.",
+        "date": "2024-8-22",
+        "status": "available"
+    },
+    {
+        "file": "BlueDoor&GoldenWall.jpeg",
+        "title": "Blue Door & Golden Wall",
+        "material": "Acrylic on canvas",
+        "dimensions": "20 x 30 cm",
+        "price": 350,
+        "description": "A vibrant blue door resting against a warm golden wall, symbolizing comfort, color harmony, and welcoming stillness.",
+        "date": "2025-7-10",
+        "status": "sold_out"
+    },
+    {
+    "file": "BlueBotanicalFrame.jpeg",
+    "title": "Blue Botanical Frame",
+    "material": "Acrylic on canson and Wooden Frame",
+    "dimensions": "40 x 50 cm",
+    "price": 350,
+    "description": "A calm blue floral centerpiece surrounded by decorative borders, expressing balance, simplicity, and quiet elegance.",
+    "date": "2025-2-1",
+    "status": "available",
+    "collection": {
+    "name": "Frames On Frames"
+    }
+    },
+    {
+    "file": "GardenWhispers.jpeg",
+    "title": "Garden Whispers",
+    "material": "Acrylic on canson and Wooden Frame",
+    "dimensions": "40 x 50 cm",
+    "price": 350,
+    "description": "Soft red blossoms and gentle butterflies float around a delicate green stem, capturing the quiet poetry of a peaceful garden.",
+    "date": "2025-2-30",
+    "status": "available",
+    "collection": {
+    "name": "Frames On Frames"
+    }
+    },
+    {
+    "file": "TheOldStoneDoor.jpeg",
+    "title": "The Old Stone Door",
+    "material": "Ink on canson",
+    "dimensions": "20 x 25 cm",
+    "price": 220,
+    "description": "Stones doorway with potted plants, reflecting mystery, history, and the beauty of hidden places.",
+    "date": "2024-8-22",
+    "status": "sold_out"
+    },
+    {
+    "file": "Lifted.jpeg",
+    "title": "Ballet in Flight",
+    "material": "Acrylic on canson and Wooden Frame",
+    "dimensions": "20 x 25 cm",
+    "price": 350,
+    "description": "A graceful ballet lift where a dancer carries his partner as she opens her arms, expressing freedom, balance, and pure elegance.",
+    "date": "2025-7-30",
+    "status": "available",
+    "collection": {
+    "name": "shades"
+    }
+    },
+    {
+    "file": "SilentRose.jpeg",
+    "title": "Silent Rose",
+    "material": "Acrylic on canson and Wooden Frame",
+    "dimensions": "20 x 25 cm",
+    "price": 350,
+    "description": "A single white rose drawn in gentle lines, symbolizing quiet love, purity, and timeless emotion.",
+    "date": "2025-8-3",
+    "status": "available",
+    "collection": {
+    "name": "shades"
+    }
+    },
+    {
+    "file": "ReachingHands.jpeg",
+    "title": "Connection",
+    "material": "Acrylic on canson and Wooden Frame",
+    "dimensions": "20 x 25 cm",
+    "price": 350,
+    "description": "Soft red blossoms and gentle butterflies float around a delicate green stem, capturing the quiet poetry of a peaceful garden.",
+    "date": "2025-8-24",
+    "status": "available",
+    "collection": {
+    "name": "shades"
+    }
+    }
+]
